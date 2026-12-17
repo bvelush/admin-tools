@@ -1,0 +1,3 @@
+[submodule "sign-rdp"]
+	path = sign-rdp
+	url = https://github.com/bvelush/sign-rdp

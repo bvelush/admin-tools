@@ -1,0 +1,23 @@
+<AppLockerPolicy Version="1">
+    <RuleCollection Type="Appx" EnforcementMode="NotConfigured" />
+    <RuleCollection Type="Dll" EnforcementMode="NotConfigured" />
+    <RuleCollection Type="Exe" EnforcementMode="AuditOnly">
+        <FilePathRule Id="0095ad67-5bf8-4175-97ff-a7764d566cb2" Name="%PROGRAMFILES%\Microsoft Office\*" Description="" UserOrGroupSid="S-1-5-32-545" Action="Allow">
+            <Conditions>
+                <FilePathCondition Path="%PROGRAMFILES%\Microsoft Office\*" />
+            </Conditions>
+        </FilePathRule>
+        <FilePathRule Id="454ae7e9-f89d-4cc3-a6ad-888d6ec7c656" Name="*" Description="" UserOrGroupSid="S-1-5-32-545" Action="Deny">
+            <Conditions>
+                <FilePathCondition Path="*" />
+            </Conditions>
+        </FilePathRule>
+        <FilePathRule Id="fd686d83-a829-4351-8ff4-27c7de5755d2" Name="(Default Rule) All files" Description="Allows members of the local Administrators group to run all applications." UserOrGroupSid="S-1-5-32-544" Action="Allow">
+            <Conditions>
+                <FilePathCondition Path="*" />
+            </Conditions>
+        </FilePathRule>
+    </RuleCollection>
+    <RuleCollection Type="Msi" EnforcementMode="NotConfigured" />
+    <RuleCollection Type="Script" EnforcementMode="NotConfigured" />
+</AppLockerPolicy>
